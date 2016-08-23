@@ -6,12 +6,11 @@ Branco is bioinformatics software for assessing evolutionary conservation of ort
 see READEME.md
 
 #Smaple
-* branco-0.2.1  
 
 ####printing help message
 
 ```bash
-$ java -jar branco/target/scala-2.11/branco-0.2.1.jar --help
+$ java -jar branco/target/scala-2.11/branco.jar --help
 branco 0.2.1
 Usage: branco [options] <File> <File> <File | Directory>
 
@@ -29,7 +28,7 @@ Usage: branco [options] <File> <File> <File | Directory>
 #####applying to sample data
 
 ```bash
-$ java -jar branco-0.2.1.jar -r -o target/sample -t hg19 branco/src/test/resources/test3.param branco/src/test/resources/test3.nh branco/src/test/resources/test3.maf
+$ java -jar branco.jar -r -o target/sample -t hg19 branco/src/test/resources/test3.param branco/src/test/resources/test3.nh branco/src/test/resources/test3.maf
 Output path for ebls is : target/sample.bls.wig
 Output path for eblsa is : target/sample.blsa.wig
 ---and other messages---
